@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:11+08:00",
+ "updated": "2026-12-22T19:12+08:00",
  "my": {
   "Public Gold": [
    {
@@ -417,7 +417,7 @@
    },
    {
     "name": "PAMP 1/2 Kilobar Gold Cast Bar",
-    "g": 1000.0,
+    "g": 500.0,
     "sell": 247910.0,
     "stock": false,
     "url": "https://www.astonandsons.com.my/product/pamp-1-2-kilobar-gold-cast-bar/"
@@ -1513,7 +1513,7 @@
    "classic": true
   },
   {
-   "g": 1000.0,
+   "g": 500.0,
    "p": {
     "Aston & Sons": {
      "sell": 247910.0,
@@ -2538,11 +2538,11 @@
   }
  ],
  "spot": {
-  "xauusd": 3590.425,
-  "chg": -0.792186997025489,
+  "xauusd": 3590.185,
+  "chg": -0.7988184891526708,
   "usdmyr": 4.1735,
   "usdidr": 18430,
-  "myr_g": 481.7669631231212,
-  "idr_g": 2127462.5926342695
+  "myr_g": 481.7347596733486,
+  "idr_g": 2127320.3835581206
  }
 }
