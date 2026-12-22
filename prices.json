@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:48+08:00",
+ "updated": "2026-12-22T18:58+08:00",
  "my": {
   "Public Gold": [
    {
@@ -11,44 +11,44 @@
    {
     "name": "Gold bar 5g",
     "g": 5.0,
-    "sell": 2607.0,
-    "buy": 2373.0
+    "sell": 2609.0,
+    "buy": 2374.0
    },
    {
     "name": "Gold bar 10g",
     "g": 10.0,
-    "sell": 5214.0,
-    "buy": 4745.0
+    "sell": 5217.0,
+    "buy": 4748.0
    },
    {
     "name": "Gold bar 20g",
     "g": 20.0,
-    "sell": 10385.0,
-    "buy": 9554.0
+    "sell": 10391.0,
+    "buy": 9560.0
    },
    {
     "name": "Gold bar 50g",
     "g": 50.0,
-    "sell": 25843.0,
-    "buy": 23904.0
+    "sell": 25857.0,
+    "buy": 23918.0
    },
    {
     "name": "Gold bar 100g",
     "g": 100.0,
-    "sell": 51444.0,
-    "buy": 47843.0
+    "sell": 51473.0,
+    "buy": 47870.0
    },
    {
     "name": "Gold bar 250g",
     "g": 250.0,
-    "sell": 128189.0,
-    "buy": 120498.0
+    "sell": 128261.0,
+    "buy": 120565.0
    },
    {
     "name": "Gold bar 1000g",
     "g": 1000.0,
-    "sell": 512757.0,
-    "buy": 481992.0
+    "sell": 513043.0,
+    "buy": 482261.0
    },
    {
     "name": "Gold bar 0.5g",
@@ -530,51 +530,6 @@
   ],
   "Litz": [
    {
-    "name": "[5 gram] LITZ PAMP Suisse Koi Fish Special Edition Gold Bar (999.9) PG096",
-    "g": 5.0,
-    "sell": 2758.0
-   },
-   {
-    "name": "[5 gram] LITZ PAMP x Peanuts Campfire Limited Edition Gold Bar (999.9) PG094",
-    "g": 5.0,
-    "sell": 2748.0
-   },
-   {
-    "name": "[1 gram] LITZ PAMP Suisse x Hot Wheels Holiday Limited Edition Gold Bar (999.9) PG098",
-    "g": 1.0,
-    "sell": 668.0
-   },
-   {
-    "name": "[0.5 g] LITZ Peanuts Christmas Limited Edition Gold Bar (999.9) PG099",
-    "g": 0.5,
-    "sell": 398.0
-   },
-   {
-    "name": "[1 gram] LITZ PAMP x Coca-Cola 95th Anniversary Santa Limited Edition Gold Bar (999.9) PG089",
-    "g": 1.0,
-    "sell": 708.0
-   },
-   {
-    "name": "[5 gram] LITZ PAMP Suisse Lunar Goat Gold Bar (999.9) PG093",
-    "g": 5.0,
-    "sell": 2828.0
-   },
-   {
-    "name": "[5 gram] LITZ PAMP Suisse Lunar Horse Gold Bar (999.9) PG059",
-    "g": 5.0,
-    "sell": 2888.0
-   },
-   {
-    "name": "[10 gram] LITZ PAMP Suisse Good Luck Phoenix Limited Edition Gold Bar (999.9) PG081",
-    "g": 10.0,
-    "sell": 5988.0
-   },
-   {
-    "name": "[5 gram] LITZ PAMP Suisse Good Luck Phoenix Limited Edition Gold Bar (999.9) PG078",
-    "g": 5.0,
-    "sell": 3788.0
-   },
-   {
     "name": "[ 龙马精神 Dragon & Horse Set ] LITZ PAMP Suisse Lunar 5g Horse and 5g Dragon Gold Bars Set (999.9) PG060",
     "g": 5.0,
     "sell": 6988.0
@@ -615,19 +570,14 @@
     "sell": 2738.0
    },
    {
-    "name": "[5 gram] LITZ PAMP Suisse x Coca Cola Polar Bears 3 Limited Edition Gold Bar (999.9) PG083",
-    "g": 5.0,
-    "sell": 2748.0
-   },
-   {
     "name": "[5 gram] LITZ PAMP x Coca-Cola 140 Years Limited Edition Gold Bar (999.9) PG084",
     "g": 5.0,
     "sell": 2898.0
    },
    {
-    "name": "2027 Chinese New Year Goat Red Packets 999.9 Pure Gold Coin 0.10g AP0012",
-    "g": 0.1,
-    "sell": 138.0
+    "name": "[5 gram] LITZ PAMP Suisse x Coca Cola Polar Bears 3 Limited Edition Gold Bar (999.9) PG083",
+    "g": 5.0,
+    "sell": 2748.0
    },
    {
     "name": "[5 gram] LITZ PAMP The Nativity Limited Edition Gold Bar (999.9) PG088",
@@ -635,9 +585,14 @@
     "sell": 2978.0
    },
    {
-    "name": "[1 gram] LITZ PAMP x Sprite Limited Edition Gold Bar (999.9) PG092",
+    "name": "[5 gram] LITZ PAMP Suisse Good Luck Phoenix Limited Edition Gold Bar (999.9) PG078",
+    "g": 5.0,
+    "sell": 3788.0
+   },
+   {
+    "name": "[1 gram] FIFA Limited Edition Gold Bar (999.9) PG080",
     "g": 1.0,
-    "sell": 698.0
+    "sell": 828.0
    },
    {
     "name": "[1 gram] LITZ PAMP x Diet Coke Limited Edition Gold Bar (999.9) PG086",
@@ -650,19 +605,84 @@
     "sell": 898.0
    },
    {
-    "name": "[1 Ounce ] LITZ PAMP Suisse Lunar Goat Gold Bar (999.9) PG095",
-    "g": null,
-    "sell": 16968.0
-   },
-   {
-    "name": "[1 Ounce ] LITZ PAMP Suisse Lunar Horse Gold Bar (999.9) PG061",
-    "g": null,
-    "sell": 20388.0
-   },
-   {
-    "name": "[1 gram] FIFA Limited Edition Gold Bar (999.9) PG080",
+    "name": "[1 gram] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG012",
     "g": 1.0,
-    "sell": 828.0
+    "sell": 568.0
+   },
+   {
+    "name": "[2.5 gram] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG014",
+    "g": 2.5,
+    "sell": 1358.0
+   },
+   {
+    "name": "[5 gram] LITZ Royal Mint Britannia Gold Bar (999.9) PG302",
+    "g": 5.0,
+    "sell": 2618.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG001",
+    "g": 5.0,
+    "sell": 2638.0
+   },
+   {
+    "name": "[10 gram] LITZ Royal Mint Britannia Gold Bar (999.9) PG303",
+    "g": 10.0,
+    "sell": 5128.0
+   },
+   {
+    "name": "[10 gram] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG002",
+    "g": 10.0,
+    "sell": 5158.0
+   },
+   {
+    "name": "[20 gram] LITZ Royal Mint Britannia Gold Bar (999.9) PG304",
+    "g": 20.0,
+    "sell": 10078.0
+   },
+   {
+    "name": "[20 gram] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG004",
+    "g": 20.0,
+    "sell": 10108.0
+   },
+   {
+    "name": "[1 ounce] LITZ Royal Mint Britannia Gold Bar (999.9) PG307",
+    "g": 31.104,
+    "sell": 15568.0
+   },
+   {
+    "name": "[1 ounce] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG049",
+    "g": 31.104,
+    "sell": 15638.0
+   },
+   {
+    "name": "[50 gram] LITZ Royal Mint Britannia Gold Bar (999.9) PG305",
+    "g": 50.0,
+    "sell": 24758.0
+   },
+   {
+    "name": "[50 gram] LITZ PAMP Suisse  Gold Bar - Lady Fortuna (999.9) PG006",
+    "g": 50.0,
+    "sell": 24838.0
+   },
+   {
+    "name": "[100 gram] LITZ Royal Mint Britannia Gold Bar (999.9) PG306",
+    "g": 100.0,
+    "sell": 49438.0
+   },
+   {
+    "name": "[100 gram] LITZ PAMP Suisse Gold Bar - Lady Fortuna (999.9) PG010",
+    "g": 100.0,
+    "sell": 49538.0
+   },
+   {
+    "name": "[50 gram] LITZ PAMP Suisse Casting Gold Bar (999.9) PG007",
+    "g": 50.0,
+    "sell": 24688.0
+   },
+   {
+    "name": "[100 gram] LITZ PAMP Suisse Casting Gold Bar (999.9) PG008",
+    "g": 100.0,
+    "sell": 49248.0
    },
    {
     "name": "[5 gram] LITZ PAMP Suisse The Buddha Limited Edition Gold Bar (999.9) PG076",
@@ -685,7 +705,22 @@
     "sell": 1788.0
    },
    {
+    "name": "[5 gram] LITZ PAMP Suisse x Barbie Limited Edition Gold Bar (999.9) PG071",
+    "g": 5.0,
+    "sell": 3368.0
+   },
+   {
     "name": "[1 gram] LITZ PAMP Suisse x Hot Wheels™ Race to Win Limited Edition Gold Bar (999.9) PG053",
+    "g": 1.0,
+    "sell": 1088.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x NASCAR Mexico City Limited Edition Gold Bar (999.9) PG048",
+    "g": 1.0,
+    "sell": 738.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Barbie™ Valentine’s Day Limited Edition Gold Bar (999.9) PG065",
     "g": 1.0,
     "sell": 1088.0
    },
@@ -695,14 +730,14 @@
     "sell": 1288.0
    },
    {
-    "name": "[1 gram] LITZ PAMP x Barbie™ Valentine’s Day Limited Edition Gold Bar (999.9) PG065",
-    "g": 1.0,
-    "sell": 1088.0
+    "name": "[0.5 g] LITZ Peanuts Great Pumpkin Charlie Brown 60th Anniversary Limited Edition Gold Bar (999.9) PG090",
+    "g": 0.5,
+    "sell": 488.0
    },
    {
-    "name": "[5 gram] LITZ PAMP Suisse x Barbie Limited Edition Gold Bar (999.9) PG071",
-    "g": 5.0,
-    "sell": 3368.0
+    "name": "[0.5 gram] LITZ PAMP x NASCAR Racing Limited Edition Gold Bar (999.9) PG033",
+    "g": 0.5,
+    "sell": 428.0
    },
    {
     "name": "[0.5g] LITZ Holiday Charlie Brown & Snoopy Limited Edition Gold Bar (999.9) PG063",
@@ -733,16 +768,6 @@
     "name": "[1 gram] LITZ PAMP Suisse x Coca-Cola Cherry Coke 40th Anniversary Limited Edition Gold Bar (999.9) PG058",
     "g": 1.0,
     "sell": 938.0
-   },
-   {
-    "name": "[0.5 gram] LITZ PAMP x NASCAR Racing Limited Edition Gold Bar (999.9) PG033",
-    "g": 0.5,
-    "sell": 428.0
-   },
-   {
-    "name": "[1 gram] LITZ PAMP x NASCAR Mexico City Limited Edition Gold Bar (999.9) PG048",
-    "g": 1.0,
-    "sell": 738.0
    },
    {
     "name": "[1.2 gram] LITZ PAMP Suisse x Coca-Cola Bottle Cap Limited Edition Gold Bar (999.9) PG050",
@@ -1176,11 +1201,11 @@
  },
  "errors": [],
  "spot": {
-  "xauusd": 3588.96,
-  "chg": -0.8326667302184598,
+  "xauusd": 3588.855,
+  "chg": -0.8355680080240995,
   "usdmyr": 4.1735,
   "usdidr": 18430,
-  "myr_g": 481.570387898468,
-  "idr_g": 2126594.5247319434
+  "myr_g": 481.55629888919253,
+  "idr_g": 2126532.308261128
  }
 }
