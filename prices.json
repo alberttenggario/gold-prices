@@ -1,0 +1,1186 @@
+{
+ "updated": "2026-12-22T18:48+08:00",
+ "my": {
+  "Public Gold": [
+   {
+    "name": "GAP 1g (accumulation)",
+    "g": 1.0,
+    "sell": 523.0,
+    "buy": null
+   },
+   {
+    "name": "Gold bar 5g",
+    "g": 5.0,
+    "sell": 2607.0,
+    "buy": 2373.0
+   },
+   {
+    "name": "Gold bar 10g",
+    "g": 10.0,
+    "sell": 5214.0,
+    "buy": 4745.0
+   },
+   {
+    "name": "Gold bar 20g",
+    "g": 20.0,
+    "sell": 10385.0,
+    "buy": 9554.0
+   },
+   {
+    "name": "Gold bar 50g",
+    "g": 50.0,
+    "sell": 25843.0,
+    "buy": 23904.0
+   },
+   {
+    "name": "Gold bar 100g",
+    "g": 100.0,
+    "sell": 51444.0,
+    "buy": 47843.0
+   },
+   {
+    "name": "Gold bar 250g",
+    "g": 250.0,
+    "sell": 128189.0,
+    "buy": 120498.0
+   },
+   {
+    "name": "Gold bar 1000g",
+    "g": 1000.0,
+    "sell": 512757.0,
+    "buy": 481992.0
+   },
+   {
+    "name": "Gold bar 0.5g",
+    "g": 0.5,
+    "sell": 305.0,
+    "buy": 1.0
+   }
+  ],
+  "Aston & Sons": [
+   {
+    "name": "PAMP Suisse Koi Fish 2026 – 5 Gram Gold Bar",
+    "g": 5.0,
+    "sell": 2829.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-koi-fish-2026-5-gram-gold-bar/"
+   },
+   {
+    "name": "PAMP Coca-Cola® 95th Anniversary Santa – 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 770.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-coca-cola-95th-anniversary-santa-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "Peanuts Christmas Gift – 0.5 Gram Gold Bar (Limited Edition) (Made by PAMP)",
+    "g": 0.5,
+    "sell": 447.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/peanuts-christmas-gift-0-5-gram-gold-bar-limited-edition-made-by-pamp/"
+   },
+   {
+    "name": "Peanuts Campfire – 5 Gram Gold Bar (Limited Edition) (Made by PAMP)",
+    "g": 5.0,
+    "sell": 2816.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/peanuts-campfire-5-gram-gold-bar-limited-edition-made-by-pamp/"
+   },
+   {
+    "name": "PAMP Suisse Zodiac Set – 12 × 0.5 Gram Gold Bars (Limited Edition)",
+    "g": 0.5,
+    "sell": 7300.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-zodiac-set-12-x-0-5-gram-gold-bars-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Lunar Legend Year of the Goat 2027 – Legend of the Three Goats 5 Gram Gold Bar",
+    "g": 5.0,
+    "sell": 2716.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-goat-2027-legend-of-the-three-goats-5-gram-gold-bar/"
+   },
+   {
+    "name": "PAMP Suisse Lunar Legend Year of the Goat 2027 – Legend of the Three Goats 1 oz Gold Bar",
+    "g": 31.104,
+    "sell": 15984.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-goat-2027-legend-of-the-three-goats-1-oz-gold-bar/"
+   },
+   {
+    "name": "Sprite® Bottle Cap Set: 1.2g Gold + 6g Silver Coin (with Box & COA) (Limited Edition) (Made by Pamp)",
+    "g": 1.2,
+    "sell": 1584.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/sprite-bottle-cap-set-1-2g-gold-6g-silver-coin-with-box-coa-limited-edition-made-by-pamp/"
+   },
+   {
+    "name": "PAMP Coca-Cola® Polar Bear Hugs – 5 Gram Gold Bar (Limited Edition) (Version 3)",
+    "g": 5.0,
+    "sell": 2872.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-coca-cola-polar-bear-hugs-5-gram-gold-bar-limited-edition-version-3/"
+   },
+   {
+    "name": "Sprite® 65th Anniversary – 1 Gram Gold Bar (Limited Edition) (Made by Pamp)",
+    "g": 1.0,
+    "sell": 733.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/sprite-1-gram-gold-bar-limited-edition-made-by-pamp/"
+   },
+   {
+    "name": "PAMP Fender® Guitar Pick – Telecaster 75th Anniversary – 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 3138.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fender-guitar-pick-telecaster-75th-anniversary-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "Fanta® – 1 Gram Gold Bar (Limited Edition) (Made By Pamp)",
+    "g": 1.0,
+    "sell": 726.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/fanta-1-gram-gold-bar-limited-edition-made-by-pamp/"
+   },
+   {
+    "name": "Peanuts – It’s the Great Pumpkin, Charlie Brown 60th Anniversary – 0.5 Gram Gold Bar (Limited Edition) (Made by Pamp)",
+    "g": 0.5,
+    "sell": 434.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/peanuts-its-the-great-pumpkin-charlie-brown-60th-anniversary-0-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Good Luck Phoenix – 10 Gram Gold Bar (Colorized) (Limited Edition)",
+    "g": 10.0,
+    "sell": 5629.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-good-luck-phoenix-10-gram-gold-bar-colorized-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Diwali Lakshmi & Sacred Cow – 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 2935.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-diwali-lakshmi-sacred-cow-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Lucky Pig – 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 813.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lucky-pig-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse The Nativity – 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 2944.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-the-nativity-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Hot Wheels™ Holiday 1 Gram Gold Proof-Like Bar",
+    "g": 1.0,
+    "sell": 752.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-hot-wheels-holiday-1-gram-gold-proof-like-bar/"
+   },
+   {
+    "name": "PAMP Suisse Arabian Camel - 5 Gram Gold Bar with Pendant Frame (Limited Edition)",
+    "g": 5.0,
+    "sell": 2990.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-arabian-camel-5-gram-gold-bar-with-pendant-frame-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Lucky Clover – 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 2854.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lucky-clover-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Mr. Bean 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 1088.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-mr-bean-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "Diet Coke® 1 Gram Gold Bar (Limited Edition) (Made by PAMP)",
+    "g": 1.0,
+    "sell": 780.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/diet-coke-1-gram-gold-bar-limited-edition-made-by-pamp/"
+   },
+   {
+    "name": "PAMP Suisse Fender® 80th Anniversary 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 799.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-fender-80th-anniversary-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Good Luck Phoenix 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 3788.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-good-luck-phoenix-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Coca-Cola® 140 Years Anniversary 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 3036.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-coca-cola-140-years-anniversary-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse FIFA World Cup 26™ 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 980.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-fifa-world-cup-26-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "Pamp Suisse Lion of England 0.5 Gram Gold Bar (Limited Edition)",
+    "g": 0.5,
+    "sell": 688.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lion-of-england-0-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Star of David 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 1357.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-star-of-david-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Una and the Lion 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 1299.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-una-and-the-lion-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Buddha with Lotus 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 3599.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-buddha-with-lotus-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse America The Free - Bald Eagle 5 Gram Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 3313.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-america-the-free-bald-eagle-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "Pamp Suisse Lady Of Liberty 2.5 Gram Gold Bar (Limited Edition)",
+    "g": 2.5,
+    "sell": 1798.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lady-of-liberty-2-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Willy Wonka Chocolate Bar 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 1388.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-willy-wonka-chocolate-bar-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Lucky Cat 2.5 Grams Gold Bar (Limited Edition)",
+    "g": 2.5,
+    "sell": 1818.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lucky-cat-2-5-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Lucky Scarab 5 Grams Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 3788.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lucky-scarab-5-grams-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Eid Mubarak 5 Grams Gold Bar – Limited Edition (999.9 Fine)",
+    "g": 5.0,
+    "sell": 3566.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-eid-mubarak-5-grams-gold-bar-limited-edition-999-9-fine/"
+   },
+   {
+    "name": "PAMP Suisse Lunar Horse & Dragon 5g Gold Bars Set (999.9) – Golden Box Edition",
+    "g": 5.0,
+    "sell": 5561.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-horse-dragon-5g-gold-bars-set-999-9-golden-box-edition/"
+   },
+   {
+    "name": "PAMP Suisse x Barbie™ Valentine’s Day 1 Gram Gold Bar – Limited Edition (999.9 Fine)",
+    "g": 1.0,
+    "sell": 938.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-x-barbie-valentines-day-1-gram-gold-bar-limited-edition-999-9-fine/"
+   },
+   {
+    "name": "PAMP Suisse Coca-Cola® Love 1 Gram Gold Bar (Limited Edition)",
+    "g": 1.0,
+    "sell": 988.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-coca-cola-love-1-gram-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Multigram+25 Lady Fortuna™ Gold Minted Bar (1g x 25) – 999.9 Fine Gold",
+    "g": 1.0,
+    "sell": 13425.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-multigram25-lady-fortuna-gold-minted-bar-1g-x-25-999-9-fine-gold/"
+   },
+   {
+    "name": "PAMP Suisse Lunar Legend – Year of the Horse 2026 1 OZ Gold Bar",
+    "g": 31.104,
+    "sell": 16087.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-horse-2026-1-oz-gold-bar/"
+   },
+   {
+    "name": "PAMP Suisse Lunar Legend – Year of the Horse 2026 5 Grams Gold Bar",
+    "g": 5.0,
+    "sell": 3888.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-lunar-legend-year-of-the-horse-2026-5-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Suisse Cross of Christianity 5 Grams Gold Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 4599.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-cross-of-christianity-5-grams-gold-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse x Coca-Cola® Polar Bear & Friends 5 Grams Gold Bar – .9999 Fine (Limited Edition)",
+    "g": 5.0,
+    "sell": 3788.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-x-coca-cola-polar-bear-friends-5-grams-gold-bar-9999-fine-limited-edition/"
+   },
+   {
+    "name": "Willy Wonka™ 5 Grams Chocolate Gold Bar – PAMP Suisse (2025 Limited Edition)",
+    "g": 5.0,
+    "sell": 4688.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/willy-wonka-5-grams-chocolate-gold-bar-pamp-suisse-2025-limited-edition-2/"
+   },
+   {
+    "name": "2025 PAMP Suisse Good Luck Yellow Dragon 5 Grams 999.9 Gold Minted Bar (Limited Edition)",
+    "g": 5.0,
+    "sell": 4546.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/2025-pamp-suisse-good-luck-yellow-dragon-5-grams-999-9-gold-minted-bar-limited-edition/"
+   },
+   {
+    "name": "PAMP Suisse Arabian Falcon 5 Grams Gold Bar with Hanger",
+    "g": 5.0,
+    "sell": 3598.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-suisse-arabian-falcon-5-grams-gold-bar-with-hanger/"
+   },
+   {
+    "name": "2024 PAMP Lunar Calendar Dragon 1 Oz Gold",
+    "g": 31.104,
+    "sell": 21632.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/2024-pamp-lunar-calendar-dragon-1-oz-goldd/"
+   },
+   {
+    "name": "2024 PAMP Lunar Calendar Dragon 5 Grams Gold",
+    "g": 5.0,
+    "sell": 4755.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/2024-pamp-lunar-calendar-dragon-5-grams-gold/"
+   },
+   {
+    "name": "PAMP Suisse 999.9 Pure 1Oz Gold Bar",
+    "g": 31.104,
+    "sell": 15917.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/2023-pamp-suisse-999-9-pure-1oz-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 1 Gram Gold Bar",
+    "g": 1.0,
+    "sell": 657.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-1-gram-gold-bar/"
+   },
+   {
+    "name": "PAMP 1/2 Kilobar Gold Cast Bar",
+    "g": 1000.0,
+    "sell": 247910.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-1-2-kilobar-gold-cast-bar/"
+   },
+   {
+    "name": "PAMP 100 Grams Gold Cast Bar",
+    "g": 100.0,
+    "sell": 50000.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-100-grams-gold-cast-bar/"
+   },
+   {
+    "name": "PAMP 50 Grams Gold Cast Bar",
+    "g": 50.0,
+    "sell": 25087.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-50-grams-gold-cast-bar/"
+   },
+   {
+    "name": "PAMP Rosa 100 Grams Gold Bar",
+    "g": 100.0,
+    "sell": 50160.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-100-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Rosa 50 Grams Gold Bar",
+    "g": 50.0,
+    "sell": 25160.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-50-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Rosa 20 Grams Gold Bar",
+    "g": 20.0,
+    "sell": 10337.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-20-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Rosa 10 Grams Gold Bar",
+    "g": 10.0,
+    "sell": 5263.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-10-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Rosa 5 Grams Gold Bar",
+    "g": 5.0,
+    "sell": 2746.0,
+    "stock": false,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-5-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Rosa 2.5 Grams Gold Bar",
+    "g": 2.5,
+    "sell": 1427.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-2-5-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Rosa 1 Gram Gold Bar",
+    "g": 1.0,
+    "sell": 656.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-rosa-1-gram-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 10 Grams Gold Bar",
+    "g": 10.0,
+    "sell": 5263.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-10-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 5 Grams Gold Bar",
+    "g": 5.0,
+    "sell": 2746.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-5-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 2.5 Grams Gold Bar",
+    "g": 2.5,
+    "sell": 1427.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-2-5-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 20 Grams Gold Bar",
+    "g": 20.0,
+    "sell": 10337.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-20-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 50 Grams Gold Bar",
+    "g": 50.0,
+    "sell": 25222.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-50-grams-gold-bar/"
+   },
+   {
+    "name": "PAMP Fortuna 100 Grams Gold Bar",
+    "g": 100.0,
+    "sell": 50160.0,
+    "stock": true,
+    "url": "https://www.astonandsons.com.my/product/pamp-fortuna-100-grams-gold-bar/"
+   }
+  ],
+  "Litz": [
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Koi Fish Special Edition Gold Bar (999.9) PG096",
+    "g": 5.0,
+    "sell": 2758.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP x Peanuts Campfire Limited Edition Gold Bar (999.9) PG094",
+    "g": 5.0,
+    "sell": 2748.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP Suisse x Hot Wheels Holiday Limited Edition Gold Bar (999.9) PG098",
+    "g": 1.0,
+    "sell": 668.0
+   },
+   {
+    "name": "[0.5 g] LITZ Peanuts Christmas Limited Edition Gold Bar (999.9) PG099",
+    "g": 0.5,
+    "sell": 398.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Coca-Cola 95th Anniversary Santa Limited Edition Gold Bar (999.9) PG089",
+    "g": 1.0,
+    "sell": 708.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lunar Goat Gold Bar (999.9) PG093",
+    "g": 5.0,
+    "sell": 2828.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lunar Horse Gold Bar (999.9) PG059",
+    "g": 5.0,
+    "sell": 2888.0
+   },
+   {
+    "name": "[10 gram] LITZ PAMP Suisse Good Luck Phoenix Limited Edition Gold Bar (999.9) PG081",
+    "g": 10.0,
+    "sell": 5988.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Good Luck Phoenix Limited Edition Gold Bar (999.9) PG078",
+    "g": 5.0,
+    "sell": 3788.0
+   },
+   {
+    "name": "[ 龙马精神 Dragon & Horse Set ] LITZ PAMP Suisse Lunar 5g Horse and 5g Dragon Gold Bars Set (999.9) PG060",
+    "g": 5.0,
+    "sell": 6988.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Snake Lunar Gold Bar (999.9) PG026",
+    "g": 5.0,
+    "sell": 4288.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lunar Dragon Gold Bar (999.9) PG021",
+    "g": 5.0,
+    "sell": 4588.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lunar Rabbit Gold Bar (999.9) PG009B",
+    "g": 5.0,
+    "sell": 4688.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lunar Tiger Gold Bar (999.9) PG009A",
+    "g": 5.0,
+    "sell": 4788.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lunar Ox Gold Bar (999.9) PG009",
+    "g": 5.0,
+    "sell": 4888.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Arabian Camel Gold Bar (999.9) PG077",
+    "g": 5.0,
+    "sell": 2778.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lucky Charm Four-Leaf Clover Limited Edition Gold Bar (999.9) PG082",
+    "g": 5.0,
+    "sell": 2738.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse x Coca Cola Polar Bears 3 Limited Edition Gold Bar (999.9) PG083",
+    "g": 5.0,
+    "sell": 2748.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP x Coca-Cola 140 Years Limited Edition Gold Bar (999.9) PG084",
+    "g": 5.0,
+    "sell": 2898.0
+   },
+   {
+    "name": "2027 Chinese New Year Goat Red Packets 999.9 Pure Gold Coin 0.10g AP0012",
+    "g": 0.1,
+    "sell": 138.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP The Nativity Limited Edition Gold Bar (999.9) PG088",
+    "g": 5.0,
+    "sell": 2978.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Sprite Limited Edition Gold Bar (999.9) PG092",
+    "g": 1.0,
+    "sell": 698.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Diet Coke Limited Edition Gold Bar (999.9) PG086",
+    "g": 1.0,
+    "sell": 738.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Fender 80th Anniversary Limited Edition Gold Bar (999.9) PG079",
+    "g": 1.0,
+    "sell": 898.0
+   },
+   {
+    "name": "[1 Ounce ] LITZ PAMP Suisse Lunar Goat Gold Bar (999.9) PG095",
+    "g": null,
+    "sell": 16968.0
+   },
+   {
+    "name": "[1 Ounce ] LITZ PAMP Suisse Lunar Horse Gold Bar (999.9) PG061",
+    "g": null,
+    "sell": 20388.0
+   },
+   {
+    "name": "[1 gram] FIFA Limited Edition Gold Bar (999.9) PG080",
+    "g": 1.0,
+    "sell": 828.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse The Buddha Limited Edition Gold Bar (999.9) PG076",
+    "g": 5.0,
+    "sell": 3688.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Good Luck Yellow Dragon Limited Edition Gold Bar (999.9) PG052",
+    "g": 5.0,
+    "sell": 4588.0
+   },
+   {
+    "name": "[2.5 gram] LITZ PAMP Suisse Lucky Cat Limited Edition Gold Bar (999.9) PG069",
+    "g": 2.5,
+    "sell": 2488.0
+   },
+   {
+    "name": "[2.5 gram] LITZ PAMP Suisse Lady of Liberty Limited Edition Gold Bar (999.9) PG073",
+    "g": 2.5,
+    "sell": 1788.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP Suisse x Hot Wheels™ Race to Win Limited Edition Gold Bar (999.9) PG053",
+    "g": 1.0,
+    "sell": 1088.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP Suisse x Iconic Barbie™ Limited Edition Gold Bar (999.9) PG054",
+    "g": 1.0,
+    "sell": 1288.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Barbie™ Valentine’s Day Limited Edition Gold Bar (999.9) PG065",
+    "g": 1.0,
+    "sell": 1088.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse x Barbie Limited Edition Gold Bar (999.9) PG071",
+    "g": 5.0,
+    "sell": 3368.0
+   },
+   {
+    "name": "[0.5g] LITZ Holiday Charlie Brown & Snoopy Limited Edition Gold Bar (999.9) PG063",
+    "g": 0.5,
+    "sell": 888.0
+   },
+   {
+    "name": "[0.5 g] LITZ 75th Anniversary of Peanuts Bar Limited Edition Gold Bar (999.9) PG056",
+    "g": 0.5,
+    "sell": 888.0
+   },
+   {
+    "name": "[0.5 gram] LITZ PAMP Suisse Coca-Cola Valentine's Day Limited Edition Gold Bar (999.9) PG029",
+    "g": 0.5,
+    "sell": 1288.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Coca-Cola® Love Limited Edition Gold Bar (999.9) PG064",
+    "g": 1.0,
+    "sell": 1488.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x Pac-Man 45th Anniversary Limited Edition Gold Bar (999.9) PG066",
+    "g": 1.0,
+    "sell": 908.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP Suisse x Coca-Cola Cherry Coke 40th Anniversary Limited Edition Gold Bar (999.9) PG058",
+    "g": 1.0,
+    "sell": 938.0
+   },
+   {
+    "name": "[0.5 gram] LITZ PAMP x NASCAR Racing Limited Edition Gold Bar (999.9) PG033",
+    "g": 0.5,
+    "sell": 428.0
+   },
+   {
+    "name": "[1 gram] LITZ PAMP x NASCAR Mexico City Limited Edition Gold Bar (999.9) PG048",
+    "g": 1.0,
+    "sell": 738.0
+   },
+   {
+    "name": "[1.2 gram] LITZ PAMP Suisse x Coca-Cola Bottle Cap Limited Edition Gold Bar (999.9) PG050",
+    "g": 1.2,
+    "sell": 2988.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse American The Free Liberty Bell Limited Edition Gold Bar (999.9) PG051",
+    "g": 5.0,
+    "sell": 3288.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse America the Free Bald Eagle Limited Edition Gold Bar (999.9) PG075",
+    "g": 5.0,
+    "sell": 3288.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse x Coca-Cola® Holiday Polar Bears Limited Edition Gold Bar (999.9) PG028",
+    "g": 5.0,
+    "sell": 4288.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse x Coca Cola Holiday Polar Bears Limited Edition Gold Bar (999.9) PG057",
+    "g": 5.0,
+    "sell": 3688.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Eid Mubarak Limited Edition Gold Bar (999.9) PG068",
+    "g": 5.0,
+    "sell": 3638.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Arabian Falcon Gold Bar (999.9) PG032",
+    "g": 5.0,
+    "sell": 3788.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Arabian Horse Gold Bar (999.9) PG023",
+    "g": 5.0,
+    "sell": 4488.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Cross of Christianity Gold Bar (999.9) PG062",
+    "g": 5.0,
+    "sell": 5588.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Good Luck Scarab Limited Edition Gold Bar (999.9) PG070",
+    "g": 5.0,
+    "sell": 4488.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse x Wonka Chocolate Limited Edition Gold Bar (999.9) PG055",
+    "g": 5.0,
+    "sell": 4088.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse CALL OF DUTY Limited Edition Gold Bar (999.9) PG024",
+    "g": 5.0,
+    "sell": 3888.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse The Buddha Limited Edition Gold Bar (999.9) PG033",
+    "g": 5.0,
+    "sell": 5088.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lucky Pig Limited Edition Gold Bar (999.9) PG031",
+    "g": 5.0,
+    "sell": 6888.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse KOI Limited Edition Gold Bar (999.9) PG025",
+    "g": 5.0,
+    "sell": 6888.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Buddha Limited Edition Gold Bar (999.9) PG020",
+    "g": 5.0,
+    "sell": 6888.0
+   },
+   {
+    "name": "[5 gram] LITZ PAMP Suisse Lucky Cat Limited Edition Gold Bar (999.9) PG018",
+    "g": 5.0,
+    "sell": 6888.0
+   }
+  ],
+  "CH Gold": [
+   {
+    "name": "PAMP Peanuts Pumpkin 0.5G",
+    "g": 0.5,
+    "sell": 392.0
+   },
+   {
+    "name": "PAMP Hot Wheels Holiday 1G",
+    "g": 1.0,
+    "sell": 666.0
+   },
+   {
+    "name": "PAMP Cola Santa 95Yr 1G",
+    "g": 1.0,
+    "sell": 705.0
+   },
+   {
+    "name": "PAMP Peanuts Christmas 0.5G",
+    "g": 0.5,
+    "sell": 392.0
+   },
+   {
+    "name": "PAMP Peanuts Campfire 5G",
+    "g": 5.0,
+    "sell": 2750.0
+   },
+   {
+    "name": "PAMP Sprite 65Th 1G",
+    "g": 1.0,
+    "sell": 663.0
+   },
+   {
+    "name": "PAMP Cola Polar Bear 3 5G",
+    "g": 5.0,
+    "sell": 2748.0
+   },
+   {
+    "name": "PAMP Four Laef Clover 5G",
+    "g": 5.0,
+    "sell": 2734.0
+   },
+   {
+    "name": "PAMP Arabian Camel 5G",
+    "g": 5.0,
+    "sell": 2780.0
+   },
+   {
+    "name": "PAMP The Nativity 5G",
+    "g": 5.0,
+    "sell": 2737.0
+   },
+   {
+    "name": "PAMP Sprite 1.2G",
+    "g": 1.2,
+    "sell": 1268.0
+   },
+   {
+    "name": "PAMP Fender Guitar 5G",
+    "g": 5.0,
+    "sell": 2894.0
+   },
+   {
+    "name": "PAMP Lunar Goat 5G",
+    "g": 5.0,
+    "sell": 2624.0
+   },
+   {
+    "name": "PAMP Lunar Goat 1Oz",
+    "g": 31.104,
+    "sell": 15661.0
+   },
+   {
+    "name": "PAMP Fifa 1G",
+    "g": 1.0,
+    "sell": 829.0
+   },
+   {
+    "name": "PAMP Fifa 5G",
+    "g": 5.0,
+    "sell": 3486.0
+   },
+   {
+    "name": "PAMP Fortuna 1G",
+    "g": 1.0,
+    "sell": 570.0
+   },
+   {
+    "name": "PAMP Fortuna 2.5G",
+    "g": 2.5,
+    "sell": 1375.0
+   },
+   {
+    "name": "PAMP Fortuna 5G",
+    "g": 5.0,
+    "sell": 2611.0
+   },
+   {
+    "name": "PAMP Fortuna 10G",
+    "g": 10.0,
+    "sell": 5114.0
+   },
+   {
+    "name": "PAMP Fortuna 20G",
+    "g": 20.0,
+    "sell": 10078.0
+   },
+   {
+    "name": "PAMP Fortuna 50G",
+    "g": 50.0,
+    "sell": 24881.0
+   },
+   {
+    "name": "PAMP Fortuna 100G",
+    "g": 100.0,
+    "sell": 49368.0
+   },
+   {
+    "name": "PAMP Cast Bar 50G",
+    "g": 50.0,
+    "sell": 24781.0
+   },
+   {
+    "name": "PAMP Cast Bar 100G",
+    "g": 100.0,
+    "sell": 49237.0
+   },
+   {
+    "name": "PAMP Pamp Suisse 1Oz",
+    "g": 31.104,
+    "sell": 15670.0
+   },
+   {
+    "name": "PAMP Fortuna 1Oz",
+    "g": 31.104,
+    "sell": 15678.0
+   },
+   {
+    "name": "PAMP Lucky Cat 5G",
+    "g": 5.0,
+    "sell": 2765.0
+   },
+   {
+    "name": "PAMP Rosa 10G",
+    "g": 10.0,
+    "sell": 5114.0
+   }
+  ]
+ },
+ "id": {
+  "Pegadaian": [
+   {
+    "name": "Tabungan Emas 1g",
+    "g": 1.0,
+    "sell": 2239000,
+    "buy": 2167000
+   }
+  ],
+  "Antam": [
+   {
+    "name": "0.5 g",
+    "g": 0.5,
+    "sell": 1289000,
+    "buy": 1079000
+   },
+   {
+    "name": "1 g",
+    "g": 1.0,
+    "sell": 2475000,
+    "buy": 2158000
+   },
+   {
+    "name": "2 g",
+    "g": 2.0,
+    "sell": 4889000,
+    "buy": 4317000
+   },
+   {
+    "name": "3 g",
+    "g": 3.0,
+    "sell": 7307000,
+    "buy": 6476000
+   },
+   {
+    "name": "5 g",
+    "g": 5.0,
+    "sell": 12145000,
+    "buy": 10793000
+   },
+   {
+    "name": "10 g",
+    "g": 10.0,
+    "sell": 24234000,
+    "buy": 21586000
+   },
+   {
+    "name": "25 g",
+    "g": 25.0,
+    "sell": 60456000,
+    "buy": 53700000
+   },
+   {
+    "name": "50 g",
+    "g": 50.0,
+    "sell": 120831000,
+    "buy": 107401000
+   },
+   {
+    "name": "100 g",
+    "g": 100.0,
+    "sell": 241583000,
+    "buy": 214802000
+   }
+  ],
+  "UBS": [
+   {
+    "name": "0.5 g",
+    "g": 0.5,
+    "sell": 1264000,
+    "buy": 1079000
+   },
+   {
+    "name": "1 g",
+    "g": 1.0,
+    "sell": 2340000,
+    "buy": 2158000
+   },
+   {
+    "name": "2 g",
+    "g": 2.0,
+    "sell": 4642000,
+    "buy": 4317000
+   },
+   {
+    "name": "5 g",
+    "g": 5.0,
+    "sell": 11470000,
+    "buy": 10793000
+   },
+   {
+    "name": "10 g",
+    "g": 10.0,
+    "sell": 22820000,
+    "buy": 21586000
+   },
+   {
+    "name": "25 g",
+    "g": 25.0,
+    "sell": 56937000,
+    "buy": 53700000
+   },
+   {
+    "name": "50 g",
+    "g": 50.0,
+    "sell": 113641000,
+    "buy": 107401000
+   },
+   {
+    "name": "100 g",
+    "g": 100.0,
+    "sell": 227192000,
+    "buy": 214802000
+   },
+   {
+    "name": "250 g",
+    "g": 250.0,
+    "sell": 567812000,
+    "buy": 535409000
+   },
+   {
+    "name": "500 g",
+    "g": 500.0,
+    "sell": 1134289000,
+    "buy": 1070818000
+   }
+  ],
+  "Galeri24": [
+   {
+    "name": "0.5 g",
+    "g": 0.5,
+    "sell": 1215000,
+    "buy": 1089000
+   },
+   {
+    "name": "1 g",
+    "g": 1.0,
+    "sell": 2317000,
+    "buy": 2182000
+   },
+   {
+    "name": "2 g",
+    "g": 2.0,
+    "sell": 4577000,
+    "buy": 4356000
+   },
+   {
+    "name": "5 g",
+    "g": 5.0,
+    "sell": 11359000,
+    "buy": 10890000
+   },
+   {
+    "name": "10 g",
+    "g": 10.0,
+    "sell": 22658000,
+    "buy": 21780000
+   },
+   {
+    "name": "25 g",
+    "g": 25.0,
+    "sell": 56339000,
+    "buy": 54183000
+   },
+   {
+    "name": "50 g",
+    "g": 50.0,
+    "sell": 112589000,
+    "buy": 108367000
+   },
+   {
+    "name": "100 g",
+    "g": 100.0,
+    "sell": 225067000,
+    "buy": 216735000
+   },
+   {
+    "name": "250 g",
+    "g": 250.0,
+    "sell": 561285000,
+    "buy": 539156000
+   },
+   {
+    "name": "500 g",
+    "g": 500.0,
+    "sell": 1122569000,
+    "buy": 1078313000
+   },
+   {
+    "name": "1000 g",
+    "g": 1000.0,
+    "sell": 2245137000,
+    "buy": 2156627000
+   }
+  ]
+ },
+ "errors": [],
+ "spot": {
+  "xauusd": 3588.96,
+  "chg": -0.8326667302184598,
+  "usdmyr": 4.1735,
+  "usdidr": 18430,
+  "myr_g": 481.570387898468,
+  "idr_g": 2126594.5247319434
+ }
+}
